@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+.env
+static/graph.png
+app_backup.py

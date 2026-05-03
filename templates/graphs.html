@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mb-4 text-light">NBA Data Visualizations</h2>
+
+<p class="text-light mb-4" style="font-size: 1.1rem;">
+    Select a visualization to explore statistical relationships and player trends in the NBA dataset.
+</p>
+
+<div class="row">
+
+    <!-- Histogram -->
+    <div class="col-md-4 mb-4">
+        <div class="card p-3 shadow" style="background-color:#212529;">
+            <h5 class="text-warning">Points Distribution</h5>
+            <p class="text-light">Shows how player scoring is distributed across the league.</p>
+            <a href="/graphs/hist" class="btn btn-warning w-100 fw-bold">View Histogram</a>
+        </div>
+    </div>
+
+    <!-- Age vs Points -->
+    <div class="col-md-4 mb-4">
+        <div class="card p-3 shadow" style="background-color:#212529;">
+            <h5 class="text-info">Age vs Points</h5>
+            <p class="text-light">Visualizes the relationship between player age and scoring.</p>
+            <a href="/graphs/age" class="btn btn-info w-100 fw-bold">View Scatter Plot</a>
+        </div>
+    </div>
+
+    <!-- Height by Country -->
+    <div class="col-md-4 mb-4">
+        <div class="card p-3 shadow" style="background-color:#212529;">
+            <h5 class="text-success">Average Height by Country</h5>
+            <p class="text-light">Shows which countries produce the tallest players on average.</p>
+            <a href="/graphs/height-country" class="btn btn-success w-100 fw-bold">View Bar Chart</a>
+        </div>
+    </div>
+
+</div>
+
+<a href="/" class="btn btn-light mt-3">Back</a>
+{% endblock %}

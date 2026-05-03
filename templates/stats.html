@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mb-4">Explore Statistics</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+    <a href="/stats?type=country" class="btn w-100" 
+       style="background-color:#FDB927; color:#000; font-weight:bold;">
+        Avg Points by Country
+    </a>
+</div>
+
+<div class="col-md-4 mb-3">
+    <a href="/stats?type=top" class="btn w-100" 
+       style="background-color:#1D428A; color:white; font-weight:bold;">
+        Top 20 Scorers
+    </a>
+</div>
+
+<div class="col-md-4 mb-3">
+    <a href="/stats?type=old" class="btn w-100"
+       style="background-color:#C8102E; color:white; font-weight:bold;">
+        Oldest Players
+    </a>
+</div>
+
+    <div class="col-md-4 mb-3">
+        <a href="/stats?type=tall" class="btn w-100"
+        style="background-color:#4169E1; color:white; font-weight:bold;">Tallest Players</a>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <a href="/stats?type=random" class="btn w-100"
+        style="background-color:#008B8B; color:white; font-weight:bold;">
+        Random Fun Fact</a>
+    </div>
+
+</div>
+
+<hr class="my-4">
+
+<h3 class="mb-3">Results</h3>
+
+<div class="row">
+    {% for key, value in results.items() %}
+    <div class="col-md-4 col-sm-6">
+        <div class="card mb-3 shadow" 
+             style="background-color:#1A2238; border: 1px solid #3A4A75; color:white;">
+            <div class="card-body">
+                <h5 class="card-title" style="color:#FDB927;">{{ key }}</h5>
+                <p class="card-text fs-4">{{ value }}</p>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+
+{% endblock %}
